@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "bap-metaheuristics: metaheuristics for the discrete and dynamic Berth Allocation Problem"
+type: software
+authors:
+  - family-names: Bauer
+    given-names: Vanessa
+    affiliation: "Universidade do Estado de Santa Catarina (UDESC)"
+repository-code: "https://github.com/nessabauer/bap-metaheuristics"
+license: MIT
+date-released: 2026-11-04
